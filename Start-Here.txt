@@ -1,0 +1,38 @@
+FLOATNOTE FOR BRAVE AND MAC
+
+Click the Brave toolbar button to open one resizable, always-on-top Mac note.
+The window can follow you between apps and desktop Spaces. It is configured
+to overlay eligible macOS full-screen Spaces. Notes save locally as you type.
+
+ONE-TIME SETUP
+
+1. Unzip this package. If you already use Floatnote, copy the contents of the
+   new Floatnote folder over the files in your currently loaded Floatnote
+   folder. Then click Reload on the extension at brave://extensions.
+   Keeping the same folder lets the update copy your previous scratchpad.
+   For a fresh install, enable Developer mode at brave://extensions and use
+   Load unpacked to select the Floatnote folder from this download.
+2. Click Floatnote in the Brave Extensions menu. Copy the extension ID shown
+   on the setup page. Pin the toolbar icon if you want quick access.
+3. Open Install Floatnote.command and paste the ID when prompted. You can also
+   run the installer by opening Terminal, typing /bin/zsh followed by a space,
+   dragging Install Floatnote.command into the Terminal window and pressing
+   Return. The installer adds the app to your personal Applications folder
+   and registers it with Brave for the extension ID you enter.
+4. Click Floatnote in Brave again. If Brave is still showing the setup page,
+   quit and reopen Brave. If macOS blocks the locally signed app, review the
+   Floatnote entry in System Settings → Privacy & Security.
+
+USING THE NOTE
+
+Drag the title bar to move it. Drag an edge to resize it. Close it with the
+red button, then click Floatnote in Brave to bring it back. You can also open
+Floatnote from your personal Applications folder without Brave.
+
+The update copies the old note if you keep the extension's original ID and
+have not already saved a note in the Mac app. The browser copy remains
+available from the setup page. To revisit that page after setup, open Details
+for Floatnote at brave://extensions and choose Extension options.
+
+The Mac app is built for macOS 13 or newer on Apple silicon and Intel. This
+local build is ad-hoc signed. Source files are provided in the Source folder.
